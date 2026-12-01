@@ -33,7 +33,7 @@ jobs:
         run: npm install --no-audit --no-fund
 
       - name: Build production wiki
-        run: npm run build
+        run: npx vite build --base=./
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
