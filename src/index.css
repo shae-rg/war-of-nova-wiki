@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Orbitron', 'Rajdhani', sans-serif;
+    --font-label: 'Rajdhani', 'Plus Jakarta Sans', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0B0C10;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0B0C10;
+    color: #E8ECF2;
+    letter-spacing: 0.008em;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-label {
+  font-family: var(--font-label);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.won-chamfer {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
+}
+
+.won-chamfer-sm {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+
+.won-beam-amber {
+  background: linear-gradient(90deg, transparent 2%, rgba(255, 150, 69, 0.72) 50%, transparent 98%);
+}
+
+.won-beam-emerald {
+  background: linear-gradient(90deg, transparent 2%, rgba(106, 255, 162, 0.65) 50%, transparent 98%);
+}
+
+.won-heading-gradient {
+  background: linear-gradient(180deg, #FFFFFF 35%, #A9B2C2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #FFFFFF;
+}
+
+.won-amber-btn {
+  background: linear-gradient(180deg, #FFC47E 18%, #E2873A 100%);
+  color: #101010;
+}
+
+.won-amber-btn:hover {
+  filter: brightness(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

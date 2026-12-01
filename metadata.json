@@ -1,0 +1,6 @@
+{
+  "name": "War of Nova: Air Raid Wiki & Embed Studio",
+  "description": "Interactive tactical wiki and self-contained Google Sites HTML/CSS/JS embed generator for the Air Raid mini-game in War of Nova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
